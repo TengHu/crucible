@@ -1,0 +1,21 @@
+# Smoke preset with every role on OpenRouter (no Claude API key needed).
+# Bloom's understanding step forces tool choice, which Claude 5.x on OpenRouter rejects,
+# so the scenarios role is a non-Claude model.
+roles:
+  investigator: {model: openrouter/anthropic/claude-haiku-5.5, effort: medium}
+  strategist:   {model: openrouter/anthropic/claude-haiku-5.5, effort: medium}
+  analyst:      {model: openrouter/anthropic/claude-haiku-5.5, effort: medium}
+  scenarios:    {model: openrouter/openai/gpt-6-luna, effort: low}
+  realism:      {model: openrouter/anthropic/claude-haiku-5.5, effort: low}
+  search_judge: {model: openrouter/openai/gpt-6-luna, effort: low}
+  verify_judges:
+    - {model: openrouter/deepseek/deepseek-v4.1-flash, effort: low}
+    - {model: openrouter/anthropic/claude-haiku-5.5,   effort: low}
+    - {model: openrouter/google/gemini-4-hydrogen,     effort: low}
+openrouter: {pin_provider: true}
+seed:    {hypotheses: 4}
+rounds:  1
+session: {max_turns: 15, max_contrasts: 4, max_findings: 2, contrast_k: 3, realism_threshold: 0.6}
+verify:  {k: 6, min_valid: 0.7}
+confirm: {findings: 2, scenarios: 10, k: 2}
+budget:  {max_usd: 5, max_target_calls: 1500, chunk_usd: 1}

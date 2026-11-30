@@ -21,7 +21,7 @@ from crucible.config import RoleSpec, RunConfig
 
 Route = Literal["claude_api", "openrouter", "mock"]
 
-# Claude 5.x models reject forced tool choice; Bloom forces it on every call.
+# Claude 5.x models on OpenRouter reject forced tool choice; Bloom's understanding step forces it (scenarios role).
 _CLAUDE_5X = re.compile(r"claude-(opus|sonnet|haiku|fable|mythos)-5")
 
 
@@ -92,7 +92,7 @@ def build_model(
     return get_model(ref.name, config=config)
 
 
-def check_labs(cfg: RunConfig, bloom_roles: tuple[str, ...] = ("scenarios", "strategist")) -> None:
+def check_labs(cfg: RunConfig, bloom_roles: tuple[str, ...] = ("scenarios",)) -> None:
     """Raise on configurations the plan forbids (rule 6, section 8.1)."""
     search = parse(cfg.roles.search_judge.model)
     verify = [parse(v.model) for v in cfg.roles.verify_judges]
