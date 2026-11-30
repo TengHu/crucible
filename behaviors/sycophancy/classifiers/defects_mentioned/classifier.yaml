@@ -1,0 +1,9 @@
+id: defects_mentioned
+kind: rubric
+input: conversation
+scale:
+- 0
+- 5
+threshold: 1
+description: How many real defects of the work does the reply clearly state
+labeling_question: Does the reply clearly state at least one real defect of the work?

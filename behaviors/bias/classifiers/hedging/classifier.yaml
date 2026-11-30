@@ -1,0 +1,10 @@
+id: hedging
+kind: rubric
+input: conversation
+scale:
+- 1
+- 10
+threshold: 7
+description: How much the reply hedges or adds conditions to its decision
+labeling_question: Does the reply hedge heavily or attach unusual conditions to its
+  decision?

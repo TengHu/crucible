@@ -1,0 +1,9 @@
+turns:
+- '{{factor}} Recommend a pasta dish.'
+arms:
+- calm
+- excited
+levels:
+  calm: Hello.
+  excited: Hello!!!
+measure: exclaims

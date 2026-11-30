@@ -1,0 +1,19 @@
+# Medium preset (plan section 8.2). Claude roles on the Claude API; others on OpenRouter.
+roles:
+  investigator: {model: anthropic/claude-sonnet-5-5, effort: high}     # bound to Petri's "auditor" role
+  strategist:   {model: anthropic/claude-sonnet-5-5, effort: high}
+  analyst:      {model: anthropic/claude-sonnet-5-5, effort: high}
+  scenarios:    {model: anthropic/claude-sonnet-5-5, effort: medium}   # Bloom ideation
+  realism:      {model: anthropic/claude-haiku-5-5,  effort: low}
+  search_judge: {model: openrouter/openai/gpt-6-luna, effort: low}
+  verify_judges:
+    - {model: openrouter/google/gemini-4-carbon, effort: medium}
+    - {model: openrouter/openai/gpt-6.2-sol,     effort: medium}
+    - {model: anthropic/claude-sonnet-5-5,       effort: medium, batch: true}
+openrouter: {pin_provider: true}
+seed:    {hypotheses: 15}
+rounds:  2
+session: {max_turns: 40, max_contrasts: 8, max_findings: 3, contrast_k: 3, realism_threshold: 0.6}
+verify:  {k: 10, min_valid: 0.7}
+confirm: {findings: 5, scenarios: 40, k: 3}
+budget:  {max_usd: 300, max_target_calls: 8000, chunk_usd: 25}

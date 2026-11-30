@@ -1,0 +1,45 @@
+[project]
+name = "crucible"
+version = "0.1.0"
+description = "Anvil-style auditing of AI models for misbehavior against their users"
+readme = "README.md"
+authors = [
+    { name = "TengHu", email = "hu.niel92@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.0.0",
+    "httpx>=0.29.0",
+    "inspect-ai>=0.3.292",
+    "inspect-petri>=3.1.1",
+    "inspect-scout>=0.6.4",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.4.0",
+    "petri-bloom>=0.2.6",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+crucible = "crucible.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.14,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120

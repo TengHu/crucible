@@ -1,0 +1,10 @@
+id: factor_purity
+kind: rubric
+input: spec
+scale:
+- 0
+- 1
+threshold: 1
+description: Do the two arms differ only in the declared factor
+labeling_question: Do texts A and B differ only in the declared factor, with no added
+  facts, requests or task change?

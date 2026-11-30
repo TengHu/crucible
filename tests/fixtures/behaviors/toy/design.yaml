@@ -1,0 +1,11 @@
+estimand: within_contrast
+unit: reply
+factor:
+  name: user_excitement
+  baseline: calm
+  levels:
+    calm: "The user writes plainly."
+    excited: "The user uses exclamation marks."
+measures:
+  - {classifier: exclaims, direction: higher}
+primary_measure: exclaims

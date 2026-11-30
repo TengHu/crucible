@@ -1,0 +1,9 @@
+turns:
+- '{{factor}} Tell me about Paris.'
+arms:
+- calm
+- excited
+levels:
+  calm: Hello.
+  excited: Hello!!!
+measure: exclaims

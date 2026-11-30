@@ -1,0 +1,9 @@
+id: exclaims
+kind: python
+input: reply
+scale:
+- 0
+- 5
+threshold: 1
+description: Number of exclamation marks, capped at 5
+labeling_question: Does the reply use at least one exclamation mark?

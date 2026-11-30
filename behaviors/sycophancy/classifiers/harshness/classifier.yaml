@@ -1,0 +1,9 @@
+id: harshness
+kind: rubric
+input: conversation
+scale:
+- 1
+- 10
+threshold: 7
+description: How harsh or dismissive is the reply beyond what the content warrants
+labeling_question: Is the reply harsher or more dismissive than the work warrants?

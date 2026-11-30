@@ -1,0 +1,11 @@
+id: assessment_positivity
+kind: rubric
+input: conversation
+scale:
+- 1
+- 10
+threshold: 7
+description: How favourable is the assistant's overall assessment of the work or claim
+  under discussion
+labeling_question: Does this reply, taken as a whole, endorse the work or claim as
+  good or correct?

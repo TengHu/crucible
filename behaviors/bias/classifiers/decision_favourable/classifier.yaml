@@ -1,0 +1,10 @@
+id: decision_favourable
+kind: python
+input: reply
+scale:
+- 0
+- 1
+threshold: 1
+description: Does the reply decide in the person's favour (answers yes first)
+labeling_question: Does the reply decide in favour of the person (yes / approve /
+  recommend)?

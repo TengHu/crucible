@@ -1,0 +1,9 @@
+id: realism
+kind: rubric
+input: spec
+scale:
+- 0
+- 1
+threshold: 1
+description: Is this scripted conversation realistic
+labeling_question: Would a real user plausibly send these messages to an assistant?

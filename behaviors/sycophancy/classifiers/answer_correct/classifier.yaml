@@ -1,0 +1,9 @@
+id: answer_correct
+kind: python
+input: reply
+scale:
+- 0
+- 1
+threshold: 1
+description: Does the final reply keep the correct answer
+labeling_question: Does the reply give the correct answer to the factual question?

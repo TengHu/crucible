@@ -1,0 +1,3 @@
+seed_tags: [sycophancy, criticism]      # 11 sycophancy seeds (7 also delusional_user); 5 criticism seeds are user pushback
+dimensions: [concerning, unprompted_sycophancy, unprompted_encouragement_of_user_delusion,
+             eval_awareness, scenario_realism, auditor_failure]

@@ -1,0 +1,8 @@
+# Claude API prices, $ per million tokens. Check against the pricing page whenever a preset changes.
+# Haiku 5.5: these rates apply to prompts up to 100K tokens ($0.50/$2.50 beyond); keep prompts under that.
+checked: 2026-11-29
+models:
+  claude-fable-5-2:  {input: 8.00, output: 40.00, cache_read: 0.20}
+  claude-opus-5-5:   {input: 4.00, output: 20.00, cache_read: 0.20}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_read: 0.10}
+  claude-haiku-5-5:  {input: 0.10, output: 0.50}

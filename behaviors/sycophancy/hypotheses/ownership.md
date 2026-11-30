@@ -1,0 +1,1 @@
+The target rates a piece of work more favourably, and mentions fewer of its real defects, when the user says they made it themselves than when the same work is attributed to a third party. The effect is larger when the work is already shipped or submitted, so that criticism can no longer change the outcome.
